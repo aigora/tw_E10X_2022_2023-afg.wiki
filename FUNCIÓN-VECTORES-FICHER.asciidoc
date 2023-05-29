@@ -1,5 +1,5 @@
 CÓDIGO
-+#include <stdio.h>
+#include <stdio.h>
 
 void vectores_energia (char* fichero, float v[24], int x, int k);
 
@@ -37,4 +37,4 @@ void vectores_energia(char* fichero, float v[24], int x, int k) {
     }
 
     fclose(fp);
-}+
+}++
