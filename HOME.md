@@ -10,3 +10,8 @@
 [Objetivos](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/2---EXPLICACI%C3%93N-Y-OBJETIVOS-DEL-TRABAJO)
 
 
+**TUTORIAL DE USO**
+
+[Tutorial](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/3---TUTORIAL-DE-USO)
+
+
