@@ -36,4 +36,4 @@ void vectores_energia(char* fichero, float v[24], int x, int k) {
     }
 
     fclose(fp);
-}++
+}
