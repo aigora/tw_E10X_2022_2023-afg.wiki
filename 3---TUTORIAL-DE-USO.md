@@ -34,7 +34,7 @@ Para ordenar los datos de una energía de menor o mayor o viceversa. El usuario 
 
 # **Diagrama de barras**
 
-
+Esta opción permite al usuario crear un diagrama de barras que muestra la energía total generada durante dos años consecutivos para un tipo de energía específica. Para comenzar, se presentará la opción de seleccionar el tipo de energía que desea procesar. A continuación, aparecerá otra opción de imprimir el diagrama en pantalla o exportarlo.
 
 
 # **Salir**
