@@ -1,6 +1,6 @@
 Hemos usado 3 estructuras para el programa: 
 
-[ESTRUCTURAS] (https://github.com/aigora/tw_E10X_2022_2023-afg/blob/369c116adc96a4b53422e551712565fa15cb09f8/Estructuras%20usadas.c)
+[ESTRUCTURAS](https://github.com/aigora/tw_E10X_2022_2023-afg/blob/369c116adc96a4b53422e551712565fa15cb09f8/Estructuras%20usadas.c)
 
 La primera estructura _fecha_ contiene variables para mes y año, variables que se repetían en el código, ya que el usuario tenía que introducir por teclado más de una vez un mes y un año para que el programa pudiese continuar.
 
