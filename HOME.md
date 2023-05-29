@@ -20,3 +20,6 @@
 [Estructuras usadas](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/4---ESTRUCTURAS-USADAS)
 
 
+**FICHEROS USADOS**
+
+[Ficheros](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/5---FICHEROS-USADOS)
