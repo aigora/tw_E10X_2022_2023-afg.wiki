@@ -4,7 +4,7 @@ int main () {
 	void vectores_energia (char* fichero, float v[24], int x, int k);
 	
 	return 0;
-}
+}++
 void vectores_energia(char* fichero, float v[24], int x, int k) {
     FILE* fp = fopen(fichero, "r");
     if (fp == NULL) {
