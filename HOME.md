@@ -23,3 +23,8 @@
 **FICHEROS USADOS**
 
 [Ficheros](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/5---FICHEROS-USADOS)
+
+
+**FUNCIONES USADAS**
+
+[Funciones](https://github.com/aigora/tw_E10X_2022_2023-afg/wiki/6---FUNCIONES-USADAS)
