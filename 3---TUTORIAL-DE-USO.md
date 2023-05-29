@@ -19,8 +19,8 @@ Esta opción permite ver el gasto energético de cada mes de los años 2021 y 20
 
 
 # **Datos estadísticos**
-...
 
+Esta opción permite calcular el gasto energético total, medio y con su desviación típica de un mes, un año en especifico o de todo un año entero. Para ello el usuario debe primero de introducir si quiere calcular el gasto energético de un mes o de un año en especifico. A continuación, el usuario tendrá que elegir si quiere que se realice los cálculos de la energía total o la energía media generada. Por último, aparecerá una opción de si quiere que los datos obtenidos solo se impriman en pantalla o sean exportados. 
 
 # **Búsqueda de datos**
 
@@ -33,7 +33,8 @@ Para ordenar los datos de una energía de menor o mayor o viceversa. El usuario 
 
 
 # **Diagrama de barras**
-...
+
+
 
 
 # **Salir**
