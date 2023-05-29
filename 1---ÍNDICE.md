@@ -4,8 +4,6 @@
 
 * Estructuras usadas
 
-* Funcionalidades implementadas, apoyándoos en imágenes de la salida por consola y una breve explicación de las mismas.
+* Ficheros usados
 
-* Explicación sobre las funciones implementadas, sus prototipos y el porqué de la organización que habéis elegido.
-
-* Una explicación de los ficheros utilizados
+* Funciones usadas
